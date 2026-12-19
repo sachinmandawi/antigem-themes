@@ -1,0 +1,1025 @@
+/* AntiGem built-in themes (44 themes: 15 light + 29 dark) */
+/* Source: https://github.com/antigem/antigem | License: GPL-3.0 */
+
+/* Porcelain (light) - AntiGem's original clean light look with the amber accent */
+[data-theme="antigem_light"] {
+  color-scheme: light;
+  --color-bg: #F9F9FB;
+  --color-surface: #F9F9FB;
+  --color-card: #FFFFFF;
+  --color-variant: #E8EAED;
+  --color-text: #1C1917;
+  --color-muted: #78716C;
+  --color-primary: #D97706;
+  --color-secondary: #B45309;
+  --color-tertiary: #8B5CF6;
+  --color-success: #16A34A;
+  --color-warning: #D97706;
+  --color-danger: #DC2626;
+  --color-info: #3B82F6;
+  --color-code-bg: #1E1E1C;
+  --color-syntax-keyword: #C678DD;
+  --color-syntax-string: #98C379;
+  --color-syntax-function: #61AFEF;
+  --color-on-primary: #FFFFFF;
+  --color-user-bubble: #E8EAED;
+  --color-border: #E5E7EB;
+}
+
+/* Lavender (light) - Soft lilac with a violet accent */
+[data-theme="lavender"] {
+  color-scheme: light;
+  --color-bg: #F8F6FD;
+  --color-surface: #F8F6FD;
+  --color-card: #FFFFFF;
+  --color-variant: #ECE7F8;
+  --color-text: #241B3A;
+  --color-muted: #655B7F;
+  --color-primary: #7C3AED;
+  --color-secondary: #A855F7;
+  --color-tertiary: #DB2777;
+  --color-success: #15803D;
+  --color-warning: #B45309;
+  --color-danger: #DC2626;
+  --color-info: #2563EB;
+  --color-code-bg: #1E1830;
+  --color-syntax-keyword: #D8B4FE;
+  --color-syntax-string: #A7F3D0;
+  --color-syntax-function: #93C5FD;
+}
+
+/* Mountain Mist (light) - Misty mountain ridges under a pale sun, slate blue */
+[data-theme="mountain_mist"] {
+  color-scheme: light;
+  --color-bg: #EEF2F6;
+  --color-surface: #EEF2F6;
+  --color-card: #FFFFFF;
+  --color-variant: #E0E7EE;
+  --color-text: #1E2A36;
+  --color-muted: #556677;
+  --color-primary: #3B6E8F;
+  --color-secondary: #5B8C7A;
+  --color-tertiary: #8A6FB0;
+  --color-success: #2F7D4F;
+  --color-warning: #B7791F;
+  --color-danger: #C62828;
+  --color-info: #2F6FB5;
+  --color-code-bg: #1B2733;
+  --color-syntax-keyword: #C4A7E7;
+  --color-syntax-string: #B5D49A;
+  --color-syntax-function: #9CC3E6;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Sunny Sky (light) - A soft blue sky with a warm sun and white clouds */
+[data-theme="sunny_sky"] {
+  color-scheme: light;
+  --color-bg: #F2F7FC;
+  --color-surface: #F2F7FC;
+  --color-card: #FFFFFF;
+  --color-variant: #E3ECF6;
+  --color-text: #1C2733;
+  --color-muted: #566576;
+  --color-primary: #2F7DD1;
+  --color-secondary: #E58E2A;
+  --color-tertiary: #7C6FD6;
+  --color-success: #2F8A4C;
+  --color-warning: #B7791F;
+  --color-danger: #C62828;
+  --color-info: #2F6FB5;
+  --color-code-bg: #1B2430;
+  --color-syntax-keyword: #C4A7E7;
+  --color-syntax-string: #B5D49A;
+  --color-syntax-function: #9CC3E6;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Green Meadow (light) - Rolling green hills with tiny flowers and a lone tree */
+[data-theme="green_meadow"] {
+  color-scheme: light;
+  --color-bg: #F4F8F1;
+  --color-surface: #F4F8F1;
+  --color-card: #FFFFFF;
+  --color-variant: #E3EDDC;
+  --color-text: #1E2A1F;
+  --color-muted: #59685A;
+  --color-primary: #3F8F4F;
+  --color-secondary: #D08A1E;
+  --color-tertiary: #8E6FC9;
+  --color-success: #2F8A4C;
+  --color-warning: #B7791F;
+  --color-danger: #C62828;
+  --color-info: #2F6FB5;
+  --color-code-bg: #1B261D;
+  --color-syntax-keyword: #C4A7E7;
+  --color-syntax-string: #B5D49A;
+  --color-syntax-function: #9CC3E6;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Seaside (light) - A sandy shore, soft waves and seagulls */
+[data-theme="seaside"] {
+  color-scheme: light;
+  --color-bg: #F3F8FA;
+  --color-surface: #F3F8FA;
+  --color-card: #FFFFFF;
+  --color-variant: #E0ECF1;
+  --color-text: #17262E;
+  --color-muted: #536873;
+  --color-primary: #1C8FB0;
+  --color-secondary: #E0784A;
+  --color-tertiary: #7C6FD6;
+  --color-success: #2F8A4C;
+  --color-warning: #B7791F;
+  --color-danger: #C62828;
+  --color-info: #2F6FB5;
+  --color-code-bg: #15232B;
+  --color-syntax-keyword: #C4A7E7;
+  --color-syntax-string: #B5D49A;
+  --color-syntax-function: #9CC3E6;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Desert Dawn (light) - A big soft sun rising over sand dunes */
+[data-theme="desert_dawn"] {
+  color-scheme: light;
+  --color-bg: #FBF5EE;
+  --color-surface: #FBF5EE;
+  --color-card: #FFFFFF;
+  --color-variant: #F1E6D8;
+  --color-text: #2B2118;
+  --color-muted: #6E5E4E;
+  --color-primary: #C2652A;
+  --color-secondary: #B8862A;
+  --color-tertiary: #8E6FC9;
+  --color-success: #2F8A4C;
+  --color-warning: #B7791F;
+  --color-danger: #C62828;
+  --color-info: #2F6FB5;
+  --color-code-bg: #2B2118;
+  --color-syntax-keyword: #C4A7E7;
+  --color-syntax-string: #B5D49A;
+  --color-syntax-function: #9CC3E6;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Lavender Fields (light) - Rows of lavender running to the horizon */
+[data-theme="lavender_fields"] {
+  color-scheme: light;
+  --color-bg: #F8F5FC;
+  --color-surface: #F8F5FC;
+  --color-card: #FFFFFF;
+  --color-variant: #ECE6F6;
+  --color-text: #241D33;
+  --color-muted: #625A75;
+  --color-primary: #7C5CC4;
+  --color-secondary: #C2588F;
+  --color-tertiary: #3F8F7F;
+  --color-success: #2F8A4C;
+  --color-warning: #B7791F;
+  --color-danger: #C62828;
+  --color-info: #2F6FB5;
+  --color-code-bg: #211B2E;
+  --color-syntax-keyword: #C4A7E7;
+  --color-syntax-string: #B5D49A;
+  --color-syntax-function: #9CC3E6;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Autumn Leaves (light) - A leafy branch, falling leaves and warm hills */
+[data-theme="autumn_leaves"] {
+  color-scheme: light;
+  --color-bg: #FBF6F0;
+  --color-surface: #FBF6F0;
+  --color-card: #FFFFFF;
+  --color-variant: #F2E8DC;
+  --color-text: #2A1F17;
+  --color-muted: #6E5D4F;
+  --color-primary: #C0562B;
+  --color-secondary: #B57A1F;
+  --color-tertiary: #8A6E3C;
+  --color-success: #2F8A4C;
+  --color-warning: #B7791F;
+  --color-danger: #C62828;
+  --color-info: #2F6FB5;
+  --color-code-bg: #2A1F17;
+  --color-syntax-keyword: #C4A7E7;
+  --color-syntax-string: #B5D49A;
+  --color-syntax-function: #9CC3E6;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Sky (light) - Crisp, airy light blue */
+[data-theme="sky"] {
+  color-scheme: light;
+  --color-bg: #F5F8FC;
+  --color-surface: #F5F8FC;
+  --color-card: #FFFFFF;
+  --color-variant: #E3EBF5;
+  --color-text: #0F1B2D;
+  --color-muted: #52637A;
+  --color-primary: #2563EB;
+  --color-secondary: #0EA5E9;
+  --color-tertiary: #7C3AED;
+  --color-success: #16A34A;
+  --color-warning: #B45309;
+  --color-danger: #DC2626;
+  --color-info: #0284C7;
+  --color-code-bg: #0F172A;
+  --color-syntax-keyword: #C792EA;
+  --color-syntax-string: #A3E4A1;
+  --color-syntax-function: #82AAFF;
+}
+
+/* Sakura (light) - Soft cherry-blossom pink with a magenta accent */
+[data-theme="sakura"] {
+  color-scheme: light;
+  --color-bg: #FFF7F9;
+  --color-surface: #FFF7F9;
+  --color-card: #FFFFFF;
+  --color-variant: #FBE4EA;
+  --color-text: #3B1F2B;
+  --color-muted: #7F5A68;
+  --color-primary: #DB2777;
+  --color-secondary: #C026D3;
+  --color-tertiary: #7C3AED;
+  --color-success: #15803D;
+  --color-warning: #B45309;
+  --color-danger: #DC2626;
+  --color-info: #2563EB;
+  --color-code-bg: #2A1520;
+  --color-syntax-keyword: #F472B6;
+  --color-syntax-string: #86EFAC;
+  --color-syntax-function: #93C5FD;
+}
+
+/* Mint (light) - Fresh, clean light green */
+[data-theme="mint"] {
+  color-scheme: light;
+  --color-bg: #F4FBF8;
+  --color-surface: #F4FBF8;
+  --color-card: #FFFFFF;
+  --color-variant: #DDF2EA;
+  --color-text: #10231B;
+  --color-muted: #4B6858;
+  --color-primary: #059669;
+  --color-secondary: #0D9488;
+  --color-tertiary: #7C3AED;
+  --color-success: #15803D;
+  --color-warning: #B45309;
+  --color-danger: #DC2626;
+  --color-info: #0369A1;
+  --color-code-bg: #0F1E19;
+  --color-syntax-keyword: #C4B5FD;
+  --color-syntax-string: #A7F3D0;
+  --color-syntax-function: #7DD3FC;
+}
+
+/* Linen (light) - Warm minimal off-white with a burnt-orange accent */
+[data-theme="linen"] {
+  color-scheme: light;
+  --color-bg: #FBF8F3;
+  --color-surface: #FBF8F3;
+  --color-card: #FFFFFF;
+  --color-variant: #F0EBE3;
+  --color-text: #26211C;
+  --color-muted: #6F6861;
+  --color-primary: #C2410C;
+  --color-secondary: #EA580C;
+  --color-tertiary: #7C3AED;
+  --color-success: #15803D;
+  --color-warning: #B45309;
+  --color-danger: #DC2626;
+  --color-info: #1D4ED8;
+  --color-code-bg: #1F1B18;
+  --color-syntax-keyword: #E4A7F0;
+  --color-syntax-string: #B7D99A;
+  --color-syntax-function: #8FC2F0;
+}
+
+/* Paper (light) - Warm sepia paper with a rust accent, easy on the eyes */
+[data-theme="paper"] {
+  color-scheme: light;
+  --color-bg: #F7F1E3;
+  --color-surface: #F7F1E3;
+  --color-card: #FFFAEF;
+  --color-variant: #ECE3CE;
+  --color-text: #2B2418;
+  --color-muted: #6E6250;
+  --color-primary: #9A3412;
+  --color-secondary: #B45309;
+  --color-tertiary: #4D7C0F;
+  --color-success: #4D7C0F;
+  --color-warning: #B45309;
+  --color-danger: #B91C1C;
+  --color-info: #1D4ED8;
+  --color-code-bg: #2B2418;
+  --color-syntax-keyword: #F0A6CA;
+  --color-syntax-string: #B5D49A;
+  --color-syntax-function: #9CC3E6;
+}
+
+/* Solarized Light (light) - The classic low-glare cream palette */
+[data-theme="solarized_light"] {
+  color-scheme: light;
+  --color-bg: #FDF6E3;
+  --color-surface: #FDF6E3;
+  --color-card: #FFFBEF;
+  --color-variant: #EEE8D5;
+  --color-text: #073642;
+  --color-muted: #586E75;
+  --color-primary: #268BD2;
+  --color-secondary: #2AA198;
+  --color-tertiary: #6C71C4;
+  --color-success: #859900;
+  --color-warning: #B58900;
+  --color-danger: #DC322F;
+  --color-info: #268BD2;
+  --color-code-bg: #002B36;
+  --color-syntax-keyword: #859900;
+  --color-syntax-string: #2AA198;
+  --color-syntax-function: #268BD2;
+}
+
+/* Discord (dark) - Discord's dark look: deep greys, blurple accent & yellow mentions */
+[data-theme="discord"] {
+  color-scheme: dark;
+  --color-bg: #121214;
+  --color-surface: #1A1A1E;
+  --color-card: #222327;
+  --color-variant: #26272C;
+  --color-text: #FFFFFF;
+  --color-muted: #B5B6BC;
+  --color-primary: #5865F2;
+  --color-secondary: #4752C4;
+  --color-tertiary: #1ABC9C;
+  --color-success: #23A55A;
+  --color-warning: #F0B232;
+  --color-danger: #F23F43;
+  --color-info: #00A8FC;
+  --color-code-bg: #0F0F11;
+  --color-syntax-keyword: #94A8FF;
+  --color-syntax-string: #57F287;
+  --color-syntax-function: #00A8FC;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #2D305E;
+  --color-user-bubble: #2E2F35;
+  --color-border: #2E2F35;
+  --color-outline-variant: #2A2B30;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Obsidian (dark) - Refined deep black with layered surfaces and a soft periwinkle glow */
+[data-theme="obsidian"] {
+  color-scheme: dark;
+  --color-bg: #0D0E12;
+  --color-surface: #0D0E12;
+  --color-card: #16181D;
+  --color-variant: #1F2229;
+  --color-text: #ECEDF0;
+  --color-muted: #9297A3;
+  --color-primary: #8B9CFF;
+  --color-secondary: #6E7FF3;
+  --color-tertiary: #C4A1FF;
+  --color-success: #4ADE80;
+  --color-warning: #F5B454;
+  --color-danger: #F87171;
+  --color-info: #60A5FA;
+  --color-code-bg: #111318;
+  --color-syntax-keyword: #C4A1FF;
+  --color-syntax-string: #9FE2B0;
+  --color-syntax-function: #8BB4FF;
+}
+
+/* Starry Night (dark) - A navy sky full of stars, the Milky Way and a crescent moon */
+[data-theme="starry_night"] {
+  color-scheme: dark;
+  --color-bg: #0B1026;
+  --color-surface: #0B1026;
+  --color-card: #141B38;
+  --color-variant: #1C2547;
+  --color-text: #EEF1FF;
+  --color-muted: #A3ABD1;
+  --color-primary: #8EA8FF;
+  --color-secondary: #B69CFF;
+  --color-tertiary: #FFD580;
+  --color-success: #5EE0A0;
+  --color-warning: #FFD166;
+  --color-danger: #FF6B81;
+  --color-info: #7CC4FF;
+  --color-code-bg: #080C1D;
+  --color-syntax-keyword: #B69CFF;
+  --color-syntax-string: #A7F3D0;
+  --color-syntax-function: #8EA8FF;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Nebula (dark) - Violet and magenta clouds of gas, stars and a ringed planet */
+[data-theme="nebula"] {
+  color-scheme: dark;
+  --color-bg: #0E0A1F;
+  --color-surface: #0E0A1F;
+  --color-card: #181331;
+  --color-variant: #221B42;
+  --color-text: #F1ECFF;
+  --color-muted: #A9A1C9;
+  --color-primary: #C084FC;
+  --color-secondary: #F472B6;
+  --color-tertiary: #67E8F9;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-danger: #FB7185;
+  --color-info: #7DD3FC;
+  --color-code-bg: #0A0717;
+  --color-syntax-keyword: #F472B6;
+  --color-syntax-string: #A7F3D0;
+  --color-syntax-function: #C084FC;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Moonlit Lake (dark) - A full moon shimmering on a still lake below dark hills */
+[data-theme="moonlit_lake"] {
+  color-scheme: dark;
+  --color-bg: #0A1424;
+  --color-surface: #0A1424;
+  --color-card: #122036;
+  --color-variant: #1A2A44;
+  --color-text: #EAF0FA;
+  --color-muted: #9AA9C0;
+  --color-primary: #93C5FD;
+  --color-secondary: #C4B5FD;
+  --color-tertiary: #FDE68A;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-danger: #FB7185;
+  --color-info: #7DD3FC;
+  --color-code-bg: #07101D;
+  --color-syntax-keyword: #C4B5FD;
+  --color-syntax-string: #A7F3D0;
+  --color-syntax-function: #93C5FD;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Ocean Dusk (dark) - A sunset glow over calm, layered waves */
+[data-theme="ocean_dusk"] {
+  color-scheme: dark;
+  --color-bg: #0D1726;
+  --color-surface: #0D1726;
+  --color-card: #14213A;
+  --color-variant: #1B2C47;
+  --color-text: #E8F1FF;
+  --color-muted: #9DB0C8;
+  --color-primary: #4FC3F7;
+  --color-secondary: #FF9E7A;
+  --color-tertiary: #C4A1FF;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-danger: #FB7185;
+  --color-info: #67E8F9;
+  --color-code-bg: #0A111D;
+  --color-syntax-keyword: #C4A1FF;
+  --color-syntax-string: #A7F3D0;
+  --color-syntax-function: #4FC3F7;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Firefly Forest (dark) - Tall trees and fireflies glowing in the dark */
+[data-theme="firefly_forest"] {
+  color-scheme: dark;
+  --color-bg: #0B1610;
+  --color-surface: #0B1610;
+  --color-card: #13221A;
+  --color-variant: #1B2E23;
+  --color-text: #E7F3EA;
+  --color-muted: #9BB3A2;
+  --color-primary: #A3E635;
+  --color-secondary: #4ADE80;
+  --color-tertiary: #FDE047;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-danger: #F87171;
+  --color-info: #7DD3FC;
+  --color-code-bg: #08110C;
+  --color-syntax-keyword: #C4B5FD;
+  --color-syntax-string: #A3E635;
+  --color-syntax-function: #86EFAC;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Dune Night (dark) - Desert dunes under warm stars and a crescent moon */
+[data-theme="dune_night"] {
+  color-scheme: dark;
+  --color-bg: #140F1F;
+  --color-surface: #140F1F;
+  --color-card: #1E1730;
+  --color-variant: #2A2040;
+  --color-text: #F5EEE6;
+  --color-muted: #B3A69C;
+  --color-primary: #F5B971;
+  --color-secondary: #E88B5A;
+  --color-tertiary: #A78BFA;
+  --color-success: #86EFAC;
+  --color-warning: #FCD34D;
+  --color-danger: #FB7185;
+  --color-info: #93C5FD;
+  --color-code-bg: #0E0A17;
+  --color-syntax-keyword: #E88B5A;
+  --color-syntax-string: #A7F3D0;
+  --color-syntax-function: #93C5FD;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Neon Skyline (dark) - A synthwave sun behind a city of lit windows */
+[data-theme="neon_skyline"] {
+  color-scheme: dark;
+  --color-bg: #0F0B1E;
+  --color-surface: #0F0B1E;
+  --color-card: #19132E;
+  --color-variant: #241B40;
+  --color-text: #F1EDFF;
+  --color-muted: #A7A0C8;
+  --color-primary: #F472B6;
+  --color-secondary: #22D3EE;
+  --color-tertiary: #A78BFA;
+  --color-success: #4ADE80;
+  --color-warning: #FACC15;
+  --color-danger: #FB7185;
+  --color-info: #22D3EE;
+  --color-code-bg: #0A0715;
+  --color-syntax-keyword: #F472B6;
+  --color-syntax-string: #A7F3D0;
+  --color-syntax-function: #A78BFA;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Deep Sea (dark) - Light rays, bubbles and kelp in the deep blue */
+[data-theme="deep_sea"] {
+  color-scheme: dark;
+  --color-bg: #04161F;
+  --color-surface: #04161F;
+  --color-card: #0A2230;
+  --color-variant: #102D3D;
+  --color-text: #E2F5F8;
+  --color-muted: #8FB3BC;
+  --color-primary: #22D3EE;
+  --color-secondary: #2DD4BF;
+  --color-tertiary: #A5B4FC;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-danger: #FB7185;
+  --color-info: #67E8F9;
+  --color-code-bg: #03111A;
+  --color-syntax-keyword: #A5B4FC;
+  --color-syntax-string: #86EFAC;
+  --color-syntax-function: #22D3EE;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Ember Peaks (dark) - Volcanic peaks, a glowing horizon and drifting embers */
+[data-theme="ember_peaks"] {
+  color-scheme: dark;
+  --color-bg: #140C0A;
+  --color-surface: #140C0A;
+  --color-card: #1E1412;
+  --color-variant: #2A1C18;
+  --color-text: #F6EAE4;
+  --color-muted: #B59E94;
+  --color-primary: #FB923C;
+  --color-secondary: #F43F5E;
+  --color-tertiary: #FBBF24;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-danger: #F87171;
+  --color-info: #7DD3FC;
+  --color-code-bg: #0E0807;
+  --color-syntax-keyword: #F43F5E;
+  --color-syntax-string: #BEF264;
+  --color-syntax-function: #FDBA74;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Winter Night (dark) - Snow falling over pines and a little cabin with a warm window */
+[data-theme="winter_night"] {
+  color-scheme: dark;
+  --color-bg: #0B1220;
+  --color-surface: #0B1220;
+  --color-card: #131C2E;
+  --color-variant: #1B263B;
+  --color-text: #EEF3FA;
+  --color-muted: #9DAAC0;
+  --color-primary: #93C5FD;
+  --color-secondary: #C7D2FE;
+  --color-tertiary: #E0F2FE;
+  --color-success: #6EE7B7;
+  --color-warning: #FDE68A;
+  --color-danger: #FB7185;
+  --color-info: #7DD3FC;
+  --color-code-bg: #080E1A;
+  --color-syntax-keyword: #C7D2FE;
+  --color-syntax-string: #6EE7B7;
+  --color-syntax-function: #93C5FD;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Twilight Peaks (dark) - The last pink light behind purple mountains, the first stars */
+[data-theme="twilight_peaks"] {
+  color-scheme: dark;
+  --color-bg: #120F24;
+  --color-surface: #120F24;
+  --color-card: #1C1834;
+  --color-variant: #262145;
+  --color-text: #F2EEFF;
+  --color-muted: #A8A2C8;
+  --color-primary: #C4B5FD;
+  --color-secondary: #F9A8D4;
+  --color-tertiary: #FDBA74;
+  --color-success: #6EE7B7;
+  --color-warning: #FCD34D;
+  --color-danger: #FB7185;
+  --color-info: #93C5FD;
+  --color-code-bg: #0C0A1A;
+  --color-syntax-keyword: #F9A8D4;
+  --color-syntax-string: #6EE7B7;
+  --color-syntax-function: #C4B5FD;
+  --color-error: #DA373C;
+  --color-on-error: #FFFFFF;
+}
+
+/* Midnight Aurora (dark) - Deep ink-blue midnight with luminous violet, aurora teal and rose accents */
+[data-theme="midnight_aurora"] {
+  color-scheme: dark;
+  --color-bg: #0A0B14;
+  --color-surface: #0F111C;
+  --color-card: #151826;
+  --color-variant: #1C2033;
+  --color-text: #E8EAF6;
+  --color-muted: #9AA1BF;
+  --color-primary: #A78BFA;
+  --color-secondary: #7C6AE6;
+  --color-tertiary: #5EEAD4;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-danger: #FB7185;
+  --color-info: #60A5FA;
+  --color-code-bg: #0C0E19;
+  --color-syntax-keyword: #C4A7FF;
+  --color-syntax-string: #9AE6B4;
+  --color-syntax-function: #7DB5FF;
+  --color-on-primary: #14102B;
+  --color-primary-container: #373256;
+  --color-user-bubble: #252A47;
+  --color-border: #2D313F;
+  --color-outline-variant: #23283F;
+  --color-error-container: #492B38;
+}
+
+/* Graphite (dark) - Warm charcoal with a glowing amber accent */
+[data-theme="graphite"] {
+  color-scheme: dark;
+  --color-bg: #121212;
+  --color-surface: #121212;
+  --color-card: #1B1B1C;
+  --color-variant: #262628;
+  --color-text: #EDEBE8;
+  --color-muted: #A29E98;
+  --color-primary: #F0A04B;
+  --color-secondary: #D9822B;
+  --color-tertiary: #B794F4;
+  --color-success: #5BD18A;
+  --color-warning: #F4C152;
+  --color-danger: #EF6B6B;
+  --color-info: #6CB4F2;
+  --color-code-bg: #161616;
+  --color-syntax-keyword: #C678DD;
+  --color-syntax-string: #98C379;
+  --color-syntax-function: #61AFEF;
+}
+
+/* Midnight (dark) - Pure black for OLED screens, with an electric cyan accent */
+[data-theme="midnight"] {
+  color-scheme: dark;
+  --color-bg: #000000;
+  --color-surface: #000000;
+  --color-card: #0F1115;
+  --color-variant: #1A1D24;
+  --color-text: #ECEFF4;
+  --color-muted: #9AA3B2;
+  --color-primary: #22D3EE;
+  --color-secondary: #0891B2;
+  --color-tertiary: #A78BFA;
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-danger: #F43F5E;
+  --color-info: #60A5FA;
+  --color-code-bg: #0A0C10;
+  --color-syntax-keyword: #C792EA;
+  --color-syntax-string: #C3E88D;
+  --color-syntax-function: #82AAFF;
+}
+
+/* High Contrast (dark) - Maximum readability: white on black with bold yellow */
+[data-theme="high_contrast"] {
+  color-scheme: dark;
+  --color-bg: #000000;
+  --color-surface: #000000;
+  --color-card: #0D0D0D;
+  --color-variant: #1F1F1F;
+  --color-text: #FFFFFF;
+  --color-muted: #D4D4D4;
+  --color-primary: #FFD60A;
+  --color-secondary: #00E5FF;
+  --color-tertiary: #FF6EFF;
+  --color-success: #00E676;
+  --color-warning: #FFC400;
+  --color-danger: #FF5252;
+  --color-info: #40C4FF;
+  --color-code-bg: #000000;
+  --color-syntax-keyword: #FF6EFF;
+  --color-syntax-string: #00E676;
+  --color-syntax-function: #40C4FF;
+}
+
+/* Amber Night (dark) - AntiGem's original warm dark look with the amber accent */
+[data-theme="antigem_dark"] {
+  color-scheme: dark;
+  --color-bg: #181816;
+  --color-surface: #181816;
+  --color-card: #232320;
+  --color-variant: #32312D;
+  --color-text: #F5F5F4;
+  --color-muted: #A8A29E;
+  --color-primary: #D97706;
+  --color-secondary: #B45309;
+  --color-tertiary: #8B5CF6;
+  --color-success: #16A34A;
+  --color-warning: #D97706;
+  --color-danger: #DC2626;
+  --color-info: #3B82F6;
+  --color-code-bg: #1E1E1C;
+  --color-syntax-keyword: #C678DD;
+  --color-syntax-string: #98C379;
+  --color-syntax-function: #61AFEF;
+  --color-on-primary: #FFFFFF;
+  --color-user-bubble: #32312D;
+  --color-border: #34332F;
+}
+
+/* Mocha (dark) - Cozy pastel dark: lavender, pink and sky on deep cocoa-blue */
+[data-theme="mocha"] {
+  color-scheme: dark;
+  --color-bg: #1E1E2E;
+  --color-surface: #1E1E2E;
+  --color-card: #252536;
+  --color-variant: #313244;
+  --color-text: #CDD6F4;
+  --color-muted: #A6ADC8;
+  --color-primary: #CBA6F7;
+  --color-secondary: #F5C2E7;
+  --color-tertiary: #89B4FA;
+  --color-success: #A6E3A1;
+  --color-warning: #F9E2AF;
+  --color-danger: #F38BA8;
+  --color-info: #89DCEB;
+  --color-code-bg: #181825;
+  --color-syntax-keyword: #CBA6F7;
+  --color-syntax-string: #A6E3A1;
+  --color-syntax-function: #89B4FA;
+}
+
+/* Neon City (dark) - Night-time city blues with electric violet */
+[data-theme="neon_city"] {
+  color-scheme: dark;
+  --color-bg: #1A1B26;
+  --color-surface: #1A1B26;
+  --color-card: #1F2335;
+  --color-variant: #292E42;
+  --color-text: #C0CAF5;
+  --color-muted: #8B93B8;
+  --color-primary: #7AA2F7;
+  --color-secondary: #BB9AF7;
+  --color-tertiary: #7DCFFF;
+  --color-success: #9ECE6A;
+  --color-warning: #E0AF68;
+  --color-danger: #F7768E;
+  --color-info: #7DCFFF;
+  --color-code-bg: #16161E;
+  --color-syntax-keyword: #BB9AF7;
+  --color-syntax-string: #9ECE6A;
+  --color-syntax-function: #7AA2F7;
+}
+
+/* Aurora (dark) - Northern-lights teal and violet over a deep night sky */
+[data-theme="aurora"] {
+  color-scheme: dark;
+  --color-bg: #0B1118;
+  --color-surface: #0B1118;
+  --color-card: #121A23;
+  --color-variant: #1A2530;
+  --color-text: #E3ECF2;
+  --color-muted: #8DA2B3;
+  --color-primary: #2DD4BF;
+  --color-secondary: #34D399;
+  --color-tertiary: #A78BFA;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-danger: #FB7185;
+  --color-info: #67E8F9;
+  --color-code-bg: #0A1016;
+  --color-syntax-keyword: #A78BFA;
+  --color-syntax-string: #86EFAC;
+  --color-syntax-function: #67E8F9;
+}
+
+/* Nord (dark) - Calm arctic blue-grey */
+[data-theme="nord"] {
+  color-scheme: dark;
+  --color-bg: #2E3440;
+  --color-surface: #2E3440;
+  --color-card: #3B4252;
+  --color-variant: #434C5E;
+  --color-text: #ECEFF4;
+  --color-muted: #A3ADC2;
+  --color-primary: #88C0D0;
+  --color-secondary: #81A1C1;
+  --color-tertiary: #B48EAD;
+  --color-success: #A3BE8C;
+  --color-warning: #EBCB8B;
+  --color-danger: #BF616A;
+  --color-info: #5E81AC;
+  --color-code-bg: #272C36;
+  --color-syntax-keyword: #81A1C1;
+  --color-syntax-string: #A3BE8C;
+  --color-syntax-function: #88C0D0;
+}
+
+/* Dracula (dark) - Dark purple with vivid pink, green and cyan */
+[data-theme="dracula"] {
+  color-scheme: dark;
+  --color-bg: #282A36;
+  --color-surface: #282A36;
+  --color-card: #303241;
+  --color-variant: #44475A;
+  --color-text: #F8F8F2;
+  --color-muted: #A9ADCB;
+  --color-primary: #BD93F9;
+  --color-secondary: #FF79C6;
+  --color-tertiary: #8BE9FD;
+  --color-success: #50FA7B;
+  --color-warning: #FFB86C;
+  --color-danger: #FF5555;
+  --color-info: #8BE9FD;
+  --color-code-bg: #21222C;
+  --color-syntax-keyword: #FF79C6;
+  --color-syntax-string: #F1FA8C;
+  --color-syntax-function: #50FA7B;
+}
+
+/* Velvet (dark) - Dusky rose and soft violet on deep plum */
+[data-theme="velvet"] {
+  color-scheme: dark;
+  --color-bg: #191724;
+  --color-surface: #191724;
+  --color-card: #1F1D2E;
+  --color-variant: #26233A;
+  --color-text: #E0DEF4;
+  --color-muted: #9A96B5;
+  --color-primary: #EBBCBA;
+  --color-secondary: #C4A7E7;
+  --color-tertiary: #9CCFD8;
+  --color-success: #95D5A7;
+  --color-warning: #F6C177;
+  --color-danger: #EB6F92;
+  --color-info: #9CCFD8;
+  --color-code-bg: #16141F;
+  --color-syntax-keyword: #C4A7E7;
+  --color-syntax-string: #F6C177;
+  --color-syntax-function: #EA9A97;
+}
+
+/* Deep Ocean (dark) - Deep navy with a sky-blue accent */
+[data-theme="ocean"] {
+  color-scheme: dark;
+  --color-bg: #0B1426;
+  --color-surface: #0B1426;
+  --color-card: #111D33;
+  --color-variant: #1A2942;
+  --color-text: #E2E8F0;
+  --color-muted: #94A3B8;
+  --color-primary: #38BDF8;
+  --color-secondary: #6366F1;
+  --color-tertiary: #F472B6;
+  --color-success: #34D399;
+  --color-warning: #FBBF24;
+  --color-danger: #FB7185;
+  --color-info: #38BDF8;
+  --color-code-bg: #070E1C;
+  --color-syntax-keyword: #C084FC;
+  --color-syntax-string: #86EFAC;
+  --color-syntax-function: #7DD3FC;
+}
+
+/* Ember (dark) - Retro warm dark: toasted browns with orange and gold */
+[data-theme="ember"] {
+  color-scheme: dark;
+  --color-bg: #1D2021;
+  --color-surface: #1D2021;
+  --color-card: #282828;
+  --color-variant: #32302F;
+  --color-text: #EBDBB2;
+  --color-muted: #A89984;
+  --color-primary: #FE8019;
+  --color-secondary: #FABD2F;
+  --color-tertiary: #D3869B;
+  --color-success: #B8BB26;
+  --color-warning: #FABD2F;
+  --color-danger: #FB4934;
+  --color-info: #83A598;
+  --color-code-bg: #1A1C1D;
+  --color-syntax-keyword: #FB4934;
+  --color-syntax-string: #B8BB26;
+  --color-syntax-function: #8EC07C;
+}
+
+/* Forest (dark) - Dark pine green with a fresh leaf accent */
+[data-theme="forest"] {
+  color-scheme: dark;
+  --color-bg: #0F1A14;
+  --color-surface: #0F1A14;
+  --color-card: #16241C;
+  --color-variant: #1E3127;
+  --color-text: #E6F0E9;
+  --color-muted: #9DB5A6;
+  --color-primary: #4ADE80;
+  --color-secondary: #2DD4BF;
+  --color-tertiary: #FACC15;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-danger: #F87171;
+  --color-info: #60A5FA;
+  --color-code-bg: #0A120E;
+  --color-syntax-keyword: #C4B5FD;
+  --color-syntax-string: #A7F3D0;
+  --color-syntax-function: #7DD3FC;
+}
+
+/* Sunset (dark) - Warm plum dusk with an orange glow */
+[data-theme="sunset"] {
+  color-scheme: dark;
+  --color-bg: #1C1020;
+  --color-surface: #1C1020;
+  --color-card: #26162B;
+  --color-variant: #342036;
+  --color-text: #F6E7EF;
+  --color-muted: #C2A3B4;
+  --color-primary: #FB923C;
+  --color-secondary: #F472B6;
+  --color-tertiary: #C084FC;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+  --color-danger: #F43F5E;
+  --color-info: #818CF8;
+  --color-code-bg: #140A17;
+  --color-syntax-keyword: #F472B6;
+  --color-syntax-string: #BEF264;
+  --color-syntax-function: #93C5FD;
+}
+
+/* Solarized Dark (dark) - The classic low-glare teal-black palette */
+[data-theme="solarized_dark"] {
+  color-scheme: dark;
+  --color-bg: #002B36;
+  --color-surface: #002B36;
+  --color-card: #073642;
+  --color-variant: #0B4452;
+  --color-text: #EEE8D5;
+  --color-muted: #93A1A1;
+  --color-primary: #268BD2;
+  --color-secondary: #2AA198;
+  --color-tertiary: #6C71C4;
+  --color-success: #859900;
+  --color-warning: #B58900;
+  --color-danger: #DC322F;
+  --color-info: #2AA198;
+  --color-code-bg: #00212B;
+  --color-syntax-keyword: #859900;
+  --color-syntax-string: #2AA198;
+  --color-syntax-function: #268BD2;
+}
